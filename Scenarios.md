@@ -77,12 +77,12 @@ Accuracy on a subset of the thesauri
 
 ## Comments
 * Babelnet (Wordnet) entries could also be considered
-
+* We don't have a baseline where to evaluate
 
 # 4. English as pivot
 
 ## Comments
-* Merge approach. The number of cases can be smaller depending on the individual performance:
+* Merged approach. The number of cases can be smaller depending on the individual performance:
 
 ## 4a) 1a+2
 ## 4b) 1a+3a
@@ -90,17 +90,3 @@ Accuracy on a subset of the thesauri
 ## 4d) 1b+2
 ## 4e) 1b+3a
 ## 4f) 1b+3b
-
-
-### Method
-### Resources
-### Evaluation
-
-
-
-
-
-### Method
-### Resources
-### Evaluation
-
