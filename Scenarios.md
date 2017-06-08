@@ -3,7 +3,7 @@
 * Numbers group similar approaches. The best option per group according to an intrinsic and extrinsic evaluation will be manually evaluated with relevance assessments.
 
 
-# 1. Query Translation
+## 1. Query Translation
 
 ## 1a) CV mapping 
 ### Method
@@ -33,7 +33,7 @@ Accuracy on a subset of the thesauri
 * The Version with only MT-extracted chunks would introduce a lot of noise -> No scenario 1c
 * Babelnet (Wordnet) entries could also be considered
 
-# 2. Abstract Translation
+## 2. Abstract Translation
 
 ### Method
 1. SMT on PubPhysc parallel corpora
@@ -49,7 +49,7 @@ Accuracy on a subset of the thesauri
 ### Evaluation
 Intrinsic evaluation: set of automatic metrics at lexical, syntactic (semantic?) levels
 
-# 3. Knowledge Based Approach
+## 3. Knowledge Based Approach
 
 ## 3a) CV mapping 
 ### Method
@@ -79,7 +79,7 @@ Accuracy on a subset of the thesauri
 * Babelnet (Wordnet) entries could also be considered
 * We don't have a baseline where to evaluate
 
-# 4. English as pivot
+## 4. English as pivot
 
 ## Comments
 * Merged approach. The number of cases can be smaller depending on the individual performance:
@@ -90,3 +90,11 @@ Accuracy on a subset of the thesauri
 ## 4d) 1b+2
 ## 4e) 1b+3a
 ## 4f) 1b+3b
+
+# Merged approaches
+
+## 5. Full record translation
+
+### 5a) 2 + 3a
+### 5b) 2 + 3b
+
