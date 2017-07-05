@@ -7,7 +7,7 @@
 
 ## 1a) CV mapping 
 ### Method
-Automatic combination of thesauri
+Automatic combination of thesauri to form a "super thesaurus"
 1. Merge by IDs among languages
 2. Merge by strings 
  
@@ -24,7 +24,7 @@ Manual evaluation?
 2. SMT phrase alignments
 
 ### Resources
-Wikipedia, parallel Pubpshyc abstracts and titles
+Wikipedia, parallel PubPsych abstracts and titles
 
 ### Evaluation
 Accuracy on a subset of the thesauri
@@ -36,12 +36,12 @@ Accuracy on a subset of the thesauri
 ## 2. Abstract Translation
 
 ### Method
-1. SMT on PubPhysc parallel corpora
+1. SMT on PubPsych parallel corpora
 * * Possibly a SMT for titles and one for abstracts
-2. NMT on PubPhysc parallel corpora
+2. NMT on PubPsych parallel corpora
 
 ### Resources
-* PubPhysc parallel corpora
+* PubPsych parallel corpora
 * General domain parallel corpora
 * In-domain comparable corpora
 * Thesauri (multilingual mappings)
@@ -70,7 +70,7 @@ Manual evaluation?
 2. SMT phrase alignments
 
 ### Resources
-Wikipedia, parallel Pubpshyc abstracts and titles
+Wikipedia, parallel PubPsych abstracts and titles
 
 ### Evaluation
 Accuracy on a subset of the thesauri
@@ -82,7 +82,7 @@ Accuracy on a subset of the thesauri
 ## 4. English as pivot
 
 ## Comments
-* Merged approach. The number of cases can be smaller depending on the individual performance:
+* Merged approach. The number of cases can be smaller depending on the performance of each individual approach. If the individual approach does not seem work properly, we can probably drop it from our combination:
 
 ### 4a) 1a+2
 ### 4b) 1a+3a
