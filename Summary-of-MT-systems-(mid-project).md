@@ -6,4 +6,4 @@
    * General domain (NMT BL)
    * Domain adapted with first PubPsych corpus (NMT PP)
 
-![Evaluation Summary](documentation/year1/img/SMTvsNMT.png )
+![Evaluation Summary](https://github.com/clubs-project/documentation/year1/img/SMTvsNMT.png)
