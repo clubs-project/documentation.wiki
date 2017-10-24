@@ -6,4 +6,4 @@
    * General domain (NMT BL)
    * Domain adapted with first PubPsych corpus (NMT PP)
 
-[i](file:///home/cristinae/Escriptori/SMTvsNMT.png)
+![Evaluation Summary](documentation/year1/img/SMTvsNMT.png )
