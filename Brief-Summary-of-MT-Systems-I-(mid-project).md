@@ -30,26 +30,52 @@ Comments:
 
 ###  Translation examples
 
-#### Abstract content 
+#### Abstract content  En2De
 
-ORIGINAL _EN_:  _This paper makes use of the German standardization sample (1,650 children) for establishing regression models predicting full-scale IQ from all of 1,022 possible nontrivial subtest combinations._
+ _This paper makes use of the German standardization sample (1,650 children) for establishing regression models predicting full-scale IQ from all of 1,022 possible nontrivial subtest combinations._<br />
+``Es wird der Einsatz der deutschen Standardisierungsstichprobe (15650 Kinder) zur Etablierung von Regressionsmodellen für die Erstellung von Regressionsmodellen aus allen 1022 möglichen nichttrivial Subtestkombinationen vorgeschlagen .``
  
-_Models are not evaluated against standard statistical criteria only but with reference to selected practitioner settings and scenarios (e. g. premature termination of regular test sequence versus planned break-off, maximum conservation of construct validity versus maximum predictive efficiency)._
-
-TRANSLATION _DE_: ``Es wird der Einsatz der deutschen Standardisierungsstichprobe ( 15650 Kinder ) zur Etablierung von Regressionsmodellen für die Erstellung von Regressionsmodellen aus allen 1022 möglichen nichttrivial Subtestkombinationen vorgeschlagen .``
-
+_Models are not evaluated against standard statistical criteria only but with reference to selected practitioner settings and scenarios (e. g. premature termination of regular test sequence versus planned break-off, maximum conservation of construct validity versus maximum predictive efficiency)._<br />
 ``Modelle werden nicht auf Standardstatistiken ausgewertet , sondern unter Bezug auf ausgewählte Praxissettings und Szenarien ( z . die vorzeitige Beendigung der regulären Testsequenz versus geplante Abbrüche , die maximale Erhaltung der Konstruktvalidität versus die maximale prädiktive Effizienz ) .
 ``
 
-ORIGINAL _DE_: _Unter Verwendung des deutschen Normierungsdatensatzes (1650 Kinder) werden für alle 1022 möglichen non-trivialen Untertestkombinationen Schätzmodelle für den Gesamt-IQ ermittelt._
+#### Abstract content  De2En
+
+_Unter Verwendung des deutschen Normierungsdatensatzes (1650 Kinder) werden für alle 1022 möglichen non-trivialen Untertestkombinationen Schätzmodelle für den Gesamt-IQ ermittelt._<br />
+``Using the German standardization datensatz ( 1650 children ) for all 1022 possible nontrivial subtest combinations , estimation models for the total IQ were determined .``
 
 _Anschließend wird in verschiedenen Anwendungsszenarien (zum Beispiel Abbruch der regulären Untertestfolge versus Verkürzung a priori) ein Ausgleich von statistischer, testtheoretischer und testpraktischer
- Perspektive gesucht, um den Anwendern eine sinnvolle Auswahl an Verkürzungsoptionen in Form praktikabler Schätzgleichungen zur Verfügung zu stellen._
-
-
-TRANSLATION _EN_: ``Using the German standardization datensatz ( 1650 children ) for all 1022 possible nontrivial subtest combinations , estimation models for the total IQ were determined .``
-
+ Perspektive gesucht, um den Anwendern eine sinnvolle Auswahl an Verkürzungsoptionen in Form praktikabler Schätzgleichungen zur Verfügung zu stellen._<br />
 ``Finally , a balance between statistical , test theoretical , and test practical perspectives is sought in different application scenarios ( e.g. , dropping out of regular subtest order versus shortening a priori ) to provide a useful selection of shorter options in the form of practical inferences .``
 
 
-#### Titles
+#### Titles En2De
+
+_Historical aspects and possibilities for integration in psychotherapy_<br />
+``Historische Aspekte und Möglichkeiten der Integration in der Psychotherapie``
+
+
+_Effects of pictures on consumer behavior_<br />
+``Auswirkungen von Bildern auf das Konsumentenverhalten``
+
+_Teacher stress. An interim report on the development of a stress reduction program_<br />
+``Lehrerbelastung Eine Zwischenbilanz zur Entwicklung eines Streßreduktionsprogramms``
+
+_Nostalgia: Longing for what is gone forever. A well-described but hardly explainable trend_<br />
+``Nostalgie: Sehnsucht nach was ist immer wieder. Ein gut beschreibenes, aber kaum erklärbares Trend``
+
+#### Titles De2En
+
+_Historische Aspekte und Möglichkeiten der Integration in der Psychotherapie_<br />
+``Historical aspects and possibilities of integration in psychotherapy``
+
+_Wirkung von Bildern auf das Konsumentenverhalten_<br />
+``Effects of pictures on consumer behavior``
+
+_Lehrerstress Ein Zwischenbericht zur Entwicklung eines Stressbewältigungsprogramms_<br />
+``Teacher stress. An interim report on the development of a stress management program``
+
+_Nostalgie: Die Sehnsucht nach dem Unwiederbringlichen Eine Zeitströmung, die sich gut beschreiben, aber kaum erklären läßt_<br />
+``Nostalgia: the desire for the unraveling. A time flow which can be described well, but hardly explained``
+
+
