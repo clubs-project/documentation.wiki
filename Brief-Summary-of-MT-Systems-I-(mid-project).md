@@ -19,9 +19,14 @@ Comments:
 
 * Current best NMT architecture:
    * Trained with Nematus: BSD 3-clause "New" or "Revised" License
-   * Allows a faster translation (only decoding) with Marian: MIT License 
+   * Allows a faster and on CPU translation (only decoding) with Marian: MIT License 
 * Ongoing experiments on a new NMT focused on interlinguality
    * Training and decoding only with Nematus: BSD 3-clause "New" or "Revised" License
    * These systems must substitute current BabelNet synsets by the CLuBS thesauri when available
+   * With current results, maybe the change is not worth
 
-* NOTE: Althogh the adaptation of NMT systems is fast, we need 3-4 months for the basic training with the new vocabulary
+* NOTE: Although the adaptation of NMT systems is fast, we need 3-4 months for the basic training with the new vocabulary
+
+
+###  Translation examples
+
