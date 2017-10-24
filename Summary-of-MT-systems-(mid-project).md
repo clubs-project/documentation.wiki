@@ -6,4 +6,22 @@
    * General domain (NMT BL)
    * Domain adapted with first PubPsych corpus (NMT PP)
 
-![Evaluation Summary](https://github.com/clubs-project/documentation/year1/img/SMTvsNMT.png)
+#### Evaluation Summary 
+
+The following table shows the BLEU scores for the _best representative_ of the previous 4 architectures on PubPhsyc titles and abstracts (arrows mark statistical significance)
+
+![Evaluation Summary](https://raw.githubusercontent.com/clubs-project/documentation/master/year1/img/SMTvsNMT.png)
+
+Comments:
+
+* NMT systems outperform SMT already with current vocabulary
+* Need for the test sets on language pairs not involving English (we have like 10 different systems for the adpatation but we cannot continue with the 10 in parallel)
+
+* Current best NMT architecture:
+   * Trained with Nematus: BSD 3-clause "New" or "Revised" License
+   * Allows a faster translation (only decoding) with Marian: MIT License 
+* Ongoing experiments on a new NMT focused on interlinguality
+   * Training and decoding only with Nematus: BSD 3-clause "New" or "Revised" License
+   * These systems must substitute current BabelNet synsets by the CLuBS thesauri when available
+
+* NOTE: Althogh the adaptation of NMT systems is fast, we need 3-4 months for the basic training with the new vocabulary
