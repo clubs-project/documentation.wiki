@@ -133,3 +133,14 @@ es-(en)-de
         trastorn novedos ||| iv diagnos hypochondri
         hipocamp dorsal ventral ||| dorsal ventral
         talam hipocamp ||| thalamus hippocampus
+
+
+### Comments
+
+* Tables are very noisy to be used without context
+* Lemmatisation of the translation tables instead of the corpus could help, but then the combination of the pairs after lemmatisation is not trivial
+* Current state of pivot translation does not allow to build a _quad-lexicon_
+* Hopefully, the inclusion of the _quad-thesaurus_ will help to anchor translations
+
+### Proposal for full query translation engine
+
