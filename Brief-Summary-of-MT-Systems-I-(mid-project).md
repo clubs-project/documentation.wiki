@@ -141,6 +141,16 @@ es-(en)-de
 * Lemmatisation of the translation tables instead of the corpus could help, but then the combination of the pairs after lemmatisation is not trivial
 * Current state of pivot translation does not allow to build a _quad-lexicon_
 * Hopefully, the inclusion of the _quad-thesaurus_ will help to anchor translations
+* Useful for keywords?
 
 ### Proposal for full query translation engine
 
+* mapping table, _quad-lexicon_ (Thesauri and/or SMT extracted table)
+
+   REWRITE
+   1. Split query fields into decreasing small parts. Try to match each part of length _n_ first against the Thesaurus, then against SMT chunks of size _n_. If we match either thesaurus/SMT chunk, we stop.
+   2. If a query chunking length _n_ leads to _x>=2_ chunks, which all match, then test again with _n-1_ chunks and see if the remainder words can be matched successfully
+
+* Advantages: 
+    1. No need for language identification
+    2. Very fast, just a look-up in a table, so it can be used online
