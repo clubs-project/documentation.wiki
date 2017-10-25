@@ -1,4 +1,4 @@
-###  MT Architectures
+###  MT Architectures for titles & abstracts
 1. Statistical MT
    * General domain (SMT BL)
    * Domain adapted with first PubPsych corpus (SMT PP)
@@ -78,4 +78,10 @@ _Lehrerstress Ein Zwischenbericht zur Entwicklung eines Stressbewältigungsprogr
 _Nostalgie: Die Sehnsucht nach dem Unwiederbringlichen Eine Zeitströmung, die sich gut beschreiben, aber kaum erklären läßt_<br />
 ``Nostalgia: the desire for the unraveling. A time flow which can be described well, but hardly explained``
 
+
+###  MT Architectures for queries (& keywords?)
+1. Statistical MT translation tables<br />
+2. Statistical MT translation tables + Controlled vocabulary
+
+#### Phrase tables
 
