@@ -95,3 +95,41 @@ _Nostalgie: Die Sehnsucht nach dem Unwiederbringlichen Eine Zeitströmung, die s
   4. "Pivot techniques" to build the multilingual phrase-table
      * features based (probabilities)
      * counts based 
+
+
+###  Translation examples
+
+#### Direct Translation
+
+en-de
+
+        head answer questionnair ||| fragebog erfasst
+        head attach formul which ||| head attachment formuliert 
+        head attach formul ||| head attachment formuliert
+        head attach ||| head attachment 
+        head bang ||| verdeutlicht 
+
+        hypocathexi ||| mehr 
+        hypochondr ||| hypochondrisch 
+        hypochondria ||| hypochondri
+        hypocortisol ||| erst hypocortisolismus 
+        hypofunct ||| hypo 
+        hypoglutamatergia ||| neurotoxizitat 
+
+en-es
+
+        hypochondria ||| mds 
+        hypochondriac ||| hipocondriac
+        hypocortisol ||| hipocortisolism disregulacion
+        hypocretin ||| hipocretin
+        hypofunct ||| hipofuncion 
+        hypoglycaemia ||| hipoglucemi
+
+#### Pivot Translation
+
+es-(en)-de
+
+        poc vez ||| bislang kaum hypochondrisch 
+        trastorn novedos ||| iv diagnos hypochondri
+        hipocamp dorsal ventral ||| dorsal ventral
+        talam hipocamp ||| thalamus hippocampus
