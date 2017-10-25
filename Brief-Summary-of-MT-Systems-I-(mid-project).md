@@ -83,5 +83,15 @@ _Nostalgie: Die Sehnsucht nach dem Unwiederbringlichen Eine Zeitströmung, die s
 1. Statistical MT translation tables<br />
 2. Statistical MT translation tables + Controlled vocabulary
 
-#### Phrase tables
+#### Methodology for the extraction of the (multilingual) translation tables
 
+  1. Mimic PubPshyc preprocessing on in-domain corpus<br />
+     (Software available at `https://github.com/clubs-project/PubPsych`)
+  2. Training and tuning of SMT systems _en-de, en-es, en-fr_
+  3. Filtering the lexical and phrase tables, minimise the noise by 
+     * keeping only the top1 choice,
+     * removing low-probability phrase-pairs
+     * removing phrases containing numbers
+  4. "Pivot techniques" to build the multilingual phrase-table
+     * features based (probabilities)
+     * counts based 
