@@ -30,7 +30,7 @@ Comments:
 
 ###  Translation examples
 
-#### Abstract content  En2De
+#### Abstract content  En2De (worse quality by far)
 
  _This paper makes use of the German standardization sample (1,650 children) for establishing regression models predicting full-scale IQ from all of 1,022 possible nontrivial subtest combinations._<br />
 ``Es wird der Einsatz der deutschen Standardisierungsstichprobe (15650 Kinder) zur Etablierung von Regressionsmodellen für die Erstellung von Regressionsmodellen aus allen 1022 möglichen nichttrivial Subtestkombinationen vorgeschlagen .``
@@ -145,11 +145,12 @@ es-(en)-de
 
 ### Proposal for full query translation engine
 
-* mapping table, _quad-lexicon_ (Thesauri and/or SMT extracted table)
+* Mapping table, _quad-lexicon_ (Thesauri and/or SMT extracted table)
 
-   REWRITE
-   1. Split query fields into decreasing small parts. Try to match each part of length _n_ first against the Thesaurus, then against SMT chunks of size _n_. If we match either thesaurus/SMT chunk, we stop.
-   2. If a query chunking length _n_ leads to _x>=2_ chunks, which all match, then test again with _n-1_ chunks and see if the remainder words can be matched successfully
+   1. Split queries into decreasing small parts and try to match each part against the Thesaurus, then the word chunks
+   2. For each chunk length _n_ first try to match it against the Thesaurus, then against SMT chunks of size _n_. If we match either the Thesaurus or a SMT phrase, we stop.
+   3. If a query chunking length _n_ leads to _>1_ chunks, which all match, then test again with _n-1_ chunks and see if the remainder words can be matched successfully
+
 
 * Advantages: 
     1. No need for language identification
